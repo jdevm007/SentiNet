@@ -1,0 +1,9 @@
+[project]
+name = "sentinet"
+version = "0.1.0"
+description = "AI-Powered Network Security Toolkit"
+authors = [
+    {name = "JDevM"}
+]
+license = {text = "MIT"}
+requires-python = ">=3.11"

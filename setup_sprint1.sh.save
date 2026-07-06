@@ -1,0 +1,217 @@
+#!/data/data/com.termux/files/usr/bin/bash
+
+echo "Creating Sprint 1 files..."
+
+# Create directories
+mkdir -p src/core
+mkdir -p src/utils
+
+# -----------------------------
+# version.py
+# -----------------------------
+cat > src/core/version.py << 'EOF'
+"""
+SentiNet Version Information
+"""
+
+APP_NAME = "SentiNet"
+VERSION = "0.1.0"
+CODENAME = "Foundation"
+
+MOTTO = "Analyze. Learn. Secure."
+
+AUTHOR = "JDevM"
+LICENSE = "MIT"
+
+PROJECT_URL = "https://github.com/jdevm007/SentiNet"
+EOF
+
+# -----------------------------
+# constants.py
+# -----------------------------
+cat > src/utils/constants.py << 'EOF'
+"""
+Shared constants used throughout SentiNet.
+"""
+
+LINE = "=" * 55
+EOF
+
+# -----------------------------
+# config.py
+# -----------------------------
+cat > src/core/config.py << 'EOF'
+"""
+Global configuration values.
+"""
+chmod +x setup_sprint1.sh
+
+from core.version import VERSION
+
+DEBUG = False
+
+APP_VERSION = VERSION
+
+REPORT_DIRECTORY = "reports"
+
+KNOWLEDGE_DIRECTORY = "knowledge"
+EOF
+
+# -----------------------------
+# logger.py
+# -----------------------------
+cat > src/core/logger.py << 'EOF'
+"""
+Logging configuration for SentiNet.
+"""
+
+import logging
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(levelname)s | %(message)s"
+)
+
+logger = logging.getLogger("SentiNet")
+EOF
+
+# -----------------------------
+# environment.py
+# -----------------------------
+cat > src/core/environment.py << 'EOF'
+"""
+Environment checks.
+"""
+
+import platform
+import sys
+
+from rich.console import Console
+
+console = Console()
+
+
+def check_environment():
+    """Verify the runtime environment."""
+
+    console.print("\n[bold]Environment Check[/bold]")
+
+    console.print(f"[green]✓[/green] Python {sys.version.split()[0]}")
+    console.print(f"[green]✓[/green] {platform.system()}")
+    console.print("[green]✓[/green] Rich library available")
+
+    console.print("\n[bold green]SentiNet initialized successfully.[/bold green]")
+EOF
+
+echo
+echo "Sprint 1 files created succe
+#!/data/data/com.termux/files/usr/bin/bash
+
+echo "Creating Sprint 1 files..."
+
+# Create directories
+mkdir -p src/core
+mkdir -p src/utils
+
+# -----------------------------
+# version.py
+# -----------------------------
+cat > src/core/version.py << 'EOF'
+"""
+SentiNet Version Information
+"""
+
+APP_NAME = "SentiNet"
+VERSION = "0.1.0"
+CODENAME = "Foundation"
+
+MOTTO = "Analyze. Learn. Secure."
+
+AUTHOR = "JDevM"
+LICENSE = "MIT"
+
+PROJECT_URL = "https://github.com/jdevm007/SentiNet"
+EOF
+
+# -----------------------------
+# constants.py
+# -----------------------------
+cat > src/utils/constants.py << 'EOF'
+"""
+Shared constants used throughout SentiNet.
+"""
+
+LINE = "=" * 55
+EOF
+
+# -----------------------------
+# config.py
+# -----------------------------
+cat > src/core/config.py << 'EOF'
+"""
+Global configuration values.
+"""
+
+from core.version import VERSION
+
+DEBUG = False
+
+APP_VERSION = VERSION
+
+REPORT_DIRECTORY = "reports"
+
+KNOWLEDGE_DIRECTORY = "knowledge"
+EOF
+
+# -----------------------------
+# logger.py
+# -----------------------------
+cat > src/core/logger.py << 'EOF'
+"""
+Logging configuration for SentiNet.
+"""
+
+import logging
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(levelname)s | %(message)s"
+)
+
+logger = logging.getLogger("SentiNet")
+EOF
+
+# -----------------------------
+# environment.py
+# -----------------------------
+cat > src/core/environment.py << 'EOF'
+"""
+Environment checks.
+"""
+
+import platform
+import sys
+
+from rich.console import Console
+
+console = Console()
+
+
+def check_environment():
+    """Verify the runtime environment."""
+
+    console.print("\n[bold]Environment Check[/bold]")
+
+    console.print(f"[green]✓[/green] Python {sys.version.split()[0]}")
+    console.print(f"[green]✓[/green] {platform.system()}")
+    console.print("[green]✓[/green] Rich library available")
+
+    console.print("\n[bold green]SentiNet initialized successfully.[/bold green]")
+EOF
+
+echo
+echo "Sprint 1 files created successfully!"
+
+chmod +x setup_sprint1.sh
+exit
+
